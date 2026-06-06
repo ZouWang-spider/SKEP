@@ -1,0 +1,75 @@
+I charge it at night and skip taking the cord with me because of the good battery life .
+[A] battery life [O] good [S] positive
+[([16, 17], [15])]
+I 'm in love with the lobster ravioli !
+0.80788
+it is of high quality , has a killer GUI , is extremely stable , is highly expandable , is bundled with lots of very good applications , is easy to use , and is absolutely gorgeous .
+[A] quality [O] high [S] positive [SSEP] [A] GUI [O] killer [S] positive [SSEP] [A] applications [O] good [S] positive [SSEP] [A] use [O] easy [S] positive
+[([4], [3]), ([9], [8]), ([26], [25]), ([31], [29])]
+the atmosphere is very nice , and a welcome escape from the rest of the SI mall .
+0.01504
+Easy to start up and does not overheat as much as other laptops .
+[A] start up [O] Easy [S] positive
+[([2, 3], [0])]
+The waiters ALWAYS look angry and even ignore their high regulars .
+0.61733
+Great laptop that offers many great features !
+[A] features [O] great [S] positive
+[([6], [5])]
+This particular location certainly uses substandard meats .
+0.62779
+One night I turned the freaking thing off after using it , the next day I turn it on , no GUI , screen all dark , power light steady , hard drive light steady and not flashing as it usually does .
+[A] GUI [O] no [S] negative [SSEP] [A] screen [O] dark [S] negative [SSEP] [A] power light [O] steady [S] neutral [SSEP] [A] hard drive light [O] steady [S] negative
+[([21], [20]), ([23], [25]), ([27, 28], [29]), ([31, 32, 33], [34])]
+The service was great , and they have a whole great deal for birthdays .
+0.30496
+However , the multi-touch gestures and large tracking area make having an external mouse unnecessary ( unless you 're gaming ) .
+[A] external mouse [O] unnecessary [S] neutral
+[([12, 13], [14])]
+This particular location certainly uses substandard meats .
+0.58479
+I love the way the entire suite of software works together .
+[A] suite of software [O] love [S] positive
+[([6, 7, 8], [1])]
+The main draw of this place is the price .
+0.83155
+The speed is incredible and I am more than satisfied .
+[A] speed [O] incredible [S] positive [SSEP] [A] speed [O] satisfied [S] positive
+[([1], [3]), ([1], [9])]
+The food is great and the prices are reasonable .
+0.86670
+I can barely use any usb devices because they will not stay connected properly .
+[A] usb devices [O] not stay connected properly [S] negative
+[([5, 6], [10, 11, 12, 13])]
+Its good to go there for drinks if you do n't want to get drunk because you 'll be lucky if you can get one drink an hour the service is so bad .
+0.75767
+When I finally had everything running with all my software installed I plugged in my droid to recharge and the system crashed .
+[A] system [O] crashed [S] negative
+[([20], [21])]
+I came to fresh expecting a great meal , and all I got was marginally so food served in a restaurant that was just so freezing we could n't enjoy eating .
+0.76049
+Pairing it with an iPhone is a pure pleasure - talk about painless syncing - used to take me forever - now it 's a snap .
+[A] syncing [O] painless [S] positive
+[([13], [12])]
+Has the warmth of a family local yet it is a great place to watch sporting events .
+0.72587
+I also got the added bonus of a 30 '' HD Monitor , which really helps to extend my screen and keep my eyes fresh !
+[A] screen [O] extend [S] neutral
+[([19], [17])]
+jazz singer had a nice voice + she made us all get up to dance to shake some cals to eat some more .
+0.71618
+The machine is slow to boot up and occasionally crashes completely .
+[A] boot up [O] slow [S] negative
+[([5, 6], [3])]
+The food is also outstanding and is served quite quickly .
+0.83583
+After paying several hundred dollars for this service , it is frustrating that you can not get help after hours .
+[A] service [O] frustrating [S] negative
+[([7], [11])]
+it is a cozy place to go with a couple of friends .
+0.75346
+I love the operating system and the preloaded software .
+[A] operating system [O] love [S] positive [SSEP] [A] preloaded software [O] love [S] positive
+[([3, 4], [1]), ([7, 8], [1])]
+it is a hidden delight complete with a quaint bar and good food .
+0.73391
